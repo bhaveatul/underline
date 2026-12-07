@@ -123,6 +123,38 @@ footer{margin:56px 0 40px;border-top:1px solid var(--rule);padding-top:20px;font
 @media (max-width:860px){.sug{grid-template-columns:1fr}}
 @media (max-width:640px){.rail{grid-template-columns:repeat(var(--n,7),minmax(110px,1fr));overflow-x:auto}nav.top{gap:12px}.cty{order:2}.links{order:3;width:100%;justify-content:flex-start;gap:16px}.cty button span{display:none}.cty button{padding:6px 10px}.cty button b{font-size:13px}.scale header b{display:flex;flex-wrap:wrap;align-items:center;gap:4px}.it.y27{grid-template-columns:minmax(0,1fr) 110px}}
 @media (max-width:400px){.links{font-size:13.5px;gap:12px}}
+.cv{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px}
+.cv button{border:1px solid var(--rule);background:var(--face);border-radius:999px;padding:3px 12px;font-size:13.5px;cursor:pointer;color:var(--ink);min-height:30px}
+.cv button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cv .lg{margin-left:auto;font-size:13px;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
+.cv .sq{display:inline-block;width:9px;height:9px;background:var(--ink)}.cv .ci{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--gold);border:1.5px solid var(--ink);margin-left:8px}
+.ruler .dot.cr:hover{fill:var(--ink)}
+.cta{margin:20px 0 0}.cta .btn{width:auto}
+.rsel+.rsel{margin-left:4px}
+.calc .cgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;margin-top:26px;align-items:start}
+.cform fieldset{margin:0 0 18px;padding:14px 20px 8px}.cform legend{font-weight:700;color:var(--ink);padding:0 8px;font-size:17px}
+.cf{margin:0 0 14px}.cf>label{display:block;font-size:14.5px;font-weight:600;color:var(--ink);margin-bottom:5px}
+.cf .cb{font-weight:500;display:flex;gap:10px;align-items:flex-start;cursor:pointer}.cf .cb input{margin-top:4px;width:18px;height:18px;flex:none}
+.cf select,.cf input[type=number]{width:100%;height:44px;font-size:16px}
+.nin{display:flex;align-items:center;gap:8px}.nin span{color:var(--muted);font-size:14px}
+.nin input{border:1px solid var(--rule);border-radius:var(--r);padding:0 12px;background:var(--face);color:var(--ink)}
+.nin input:focus,.cf select:focus{outline:2px solid var(--gold);outline-offset:1px}
+.fh{margin:5px 0 0;font-size:13px;color:var(--muted);max-width:520px}
+.acts2{display:flex;gap:18px;margin:0 0 8px}
+.cout{position:sticky;top:12px;padding:18px 22px 14px}.cout>small{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.cout .empty{color:var(--muted);margin:14px 0}
+.big3{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:10px 0 14px}.big3 span{display:block;font-size:13px;color:var(--muted)}
+.big3 b{font-family:var(--c);font-size:clamp(26px,3vw,36px);color:var(--ink);line-height:1.1}
+.big3 .sv{grid-column:1/-1;border-top:2px solid var(--gold);padding-top:8px}.big3 .sv b{font-size:clamp(34px,4.4vw,52px)}
+.kv{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-bottom:1px solid var(--hair);font-size:15px}.kv b{font-weight:600;color:var(--ink);white-space:nowrap}
+.kv.strong{font-weight:700;border-bottom:1px solid var(--rule)}.kv.warn,.eff.warn{color:#B3261E}.kv.warn b{color:#B3261E}
+.eff{font-size:14px;margin:10px 0 0;color:var(--body)}
+.rl,.rates table{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}.rl th,.rates th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:4px 0}
+.rl td,.rates td{padding:5px 0;border-top:1px solid var(--hair)}.rl td:last-child,.rl th:last-child{text-align:right}
+.rates{margin-top:24px;padding:14px 20px}.rates summary{cursor:pointer;font-weight:600;color:var(--ink)}.rates table{max-width:420px}
+@media (prefers-color-scheme:dark){.cv button[aria-pressed=true]{background:#E7B24E;color:#0C1226;border-color:#E7B24E}.kv.warn,.eff.warn,.kv.warn b{color:#FF8A80}}
+@media (max-width:860px){.calc .cgrid{grid-template-columns:1fr}.cout{position:static;order:-1}}
+@media (max-width:640px){.cv .lg{margin-left:0;width:100%}.cform fieldset{padding:12px 14px 4px}.big3{grid-template-columns:1fr 1fr}.cta .btn{width:100%}}
 </style></head><body>
 <div class="wrap">
 <nav class="top" id="nav"></nav>
@@ -583,8 +615,13 @@ var CFG={
   done:[["all","Any"],["You","You"],["Your employer","Employer"],["A CPA","CPA"],["An attorney","Attorney"]],
   who:["Full-time job","Self-employed or side hustle","Founder","Stock from work","Investor","High earner","HSA","Homeowner","Landlord","Parent","I give","Retired or 55+","Expat","Moving states","Changing jobs","Military","Student"],
   csvFile:"underline-taxbreaks-2026.csv",title:"Underline: every federal tax break for 2026",
-  foot:'Underline is information, not tax advice. Figures are for tax year 2026, federal only, before state tax, and each one is an estimate of the most a break can save in a year. Limits come from IRS Rev. Proc. 2025-32, Notice 2025-67 and Rev. Proc. 2025-19, or from the statute. The index of breaks and their code sections follows everytaxbreak.com\u2019s open dataset (CC BY 4.0). Prototype, data pulled Dec 6, 2026. <a href="underline-taxbreaks-2026.csv" download>Download the full dataset (CSV)</a>.',
-  ask:"US federal tax breaks for tax year 2026"},
+  foot:'Underline is information, not tax advice. Figures are for tax year 2026, federal only, before state tax, and each one is an estimate of the most a break can save in a year. Limits come from IRS Rev. Proc. 2025-32, Notice 2025-67 and Rev. Proc. 2025-19, or from the statute. The index of breaks and their code sections follows everytaxbreak.com\u2019s open dataset (CC BY 4.0). Prototype, data pulled Dec 6, 2026. <a href="underline-taxbreaks-2026.csv" download>Download the full dataset (CSV)</a>. The rate menu shows the 2026 federal taxable-income brackets from Rev. Proc. 2025-32.',
+  ask:"US federal tax breaks for tax year 2026",
+  brk:{single:[[12400,10],[50400,12],[105700,22],[201775,24],[256225,32],[640600,35],[Infinity,37]],
+       mfj:[[24800,10],[100800,12],[211400,22],[403550,24],[512450,32],[768700,35],[Infinity,37]],
+       hoh:[[17700,10],[67450,12],[105700,22],[201750,24],[256200,32],[640600,35],[Infinity,37]]},
+  fsNames:{single:"Single",mfj:"Married filing jointly",hoh:"Head of household"},
+  cvRel:"Deductions and the rest",cvCr:"Credits"},
  sg:{code:"sg",name:"Singapore",short:"SG",cur:"S$",top:24,rates:[2,3.5,7,11.5,15,18,19,19.5,20,22,23,24],rateName:"top resident rate",
   scope:"Singapore",yearTxt:"YA 2026",unit:"Singapore reliefs and rebates",noun:"relief",nouns:"reliefs",allLink:"All reliefs",y27:"YA 2027",y27Title:"What changes for YA 2027",
   h1:"Every tax relief, in one list.",
@@ -597,8 +634,10 @@ var CFG={
   done:[["all","Any"],["Automatic","Automatic"],["You","You claim it"]],
   who:["Employee","Self-employed","Platform worker","Married","Parent","Working mother","Supporting parents","Caregiver","Disability","NSman","NSman family","Saver","Donor","Landlord","Investor","Foreigner","Aged 55+"],
   csvFile:"underline-sg-reliefs-ya2026.csv",title:"Underline: every Singapore tax relief for YA 2026",
-  foot:'Underline is information, not tax advice. Singapore figures are for Year of Assessment 2026 (income earned in 2025) for tax-resident individuals, checked against IRAS pages, the Income Tax Act 1947 (Singapore Statutes Online) and the Budget 2026 annex on Dec 6, 2026. \u201cSaves up to\u201d is the relief times the 24% top resident rate (YA 2024 onwards); rebates count dollar for dollar. Total personal reliefs are capped at S$80,000 a year. <a href="underline-sg-reliefs-ya2026.csv" download>Download the Singapore list (CSV)</a> \u00b7 <a href="underline-sg-reliefs-ya2026.json" download>JSON</a>.',
-  ask:"Singapore personal income tax reliefs, rebates and deductions for Year of Assessment 2026"}
+  foot:'Underline is information, not tax advice. Singapore figures are for Year of Assessment 2026 (income earned in 2025) for tax-resident individuals, checked against IRAS pages, the Income Tax Act 1947 (Singapore Statutes Online) and the Budget 2026 annex on Dec 6, 2026. \u201cSaves up to\u201d is the relief times the 24% top resident rate (YA 2024 onwards); rebates count dollar for dollar. Total personal reliefs are capped at S$80,000 a year. <a href="underline-sg-reliefs-ya2026.csv" download>Download the Singapore list (CSV)</a> \u00b7 <a href="underline-sg-reliefs-ya2026.json" download>JSON</a>. The calculator uses IRAS\u2019s resident tax rates for YA 2024 onwards.',
+  ask:"Singapore personal income tax reliefs, rebates and deductions for Year of Assessment 2026",
+  brk:[[20000,0],[30000,2],[40000,3.5],[80000,7],[120000,11.5],[160000,15],[200000,18],[240000,19],[280000,19.5],[320000,20],[500000,22],[1000000,23],[Infinity,24]],
+  cvRel:"Reliefs and deductions",cvCr:"Rebates"}
 };
 var ORDER=["us","sg"];
 var CC,C,D,CUR,DLS,TOPICS,KINDS,WHO,LIST,XMIN,XMAX;
@@ -606,7 +645,7 @@ var money=function(v){return C.cur+Math.round(v).toLocaleString("en-US")};
 var mil=function(v){return v>=1e6&&v%1e5===0?C.cur+(v/1e6)+" million":money(v)};
 var noDate=function(k){return k>=0&&!DLS[k][0]};
 var S={};
-function reset(){S.q="";S.sort="worth";S.topic="all";S.kind="all";S.done="all";S.when="all";S.worth="any";S.who=[];S.nw=false;S.ended=false;S.shown=40}
+function reset(){S.cv="all";S.q="";S.sort="worth";S.topic="all";S.kind="all";S.done="all";S.when="all";S.worth="any";S.who=[];S.nw=false;S.ended=false;S.shown=40}
 var STATES={};
 function setCountry(cc){
   if(CC===cc)return;
@@ -622,9 +661,28 @@ function setCountry(cc){
   CUR=D.filter(function(b){return b.s!=="ended"});
   var key=cc==="us"?"underline-list":"underline-list-"+cc;LIST=[];try{LIST=JSON.parse(ls.get(key,"[]"))}catch(e){}LIST.key=key;
   if(STATES[cc]){S=STATES[cc].S;homeY=STATES[cc].y}else{reset();S.panel=false;try{var ss=JSON.parse(sessionStorage.getItem("underline-s-"+cc)||"null");if(ss)S=ss}catch(e){}}
+  if(cc==="us"&&!(S.fs&&C.brk[S.fs]))S.fs=ls.get("underline-fs","single");if(!C.brk[S.fs]&&cc==="us")S.fs="single";if(!S.cv)S.cv="all";
   applyRate(parseFloat(ls.get("underline-rate-"+cc,""))||C.top);
 }
+var brkOf=function(){return CC==="us"?(C.brk[S.fs]||C.brk.single):C.brk};
+function taxOn(inc,brk){var t=0,lo=0;for(var i=0;i<brk.length&&inc>lo;i++){var hi=brk[i][0];t+=(Math.min(inc,hi)-lo)*brk[i][1]/100;lo=hi}return t}
+function rangeTxt(rate){var b=brkOf(),lo=0;for(var i=0;i<b.length;i++){if(b[i][1]===rate){if(b[i][0]===Infinity)return "over "+money(lo);if(i===0)return "up to "+money(b[i][0]);return money(lo+1)+" to "+money(b[i][0])}lo=b[i][0]}return ""}
+var isCr=function(b){return b.r>=100&&b.u>0&&!b.cap};
 function applyRate(r){S.rate=r;D.forEach(function(b){if(b.r0===C.top&&b.b>0&&!b.cap){b.r=r;b.u=Math.round(b.b*r/100)}})}
+var lastSynced="";
+function toQuery(){var a=[],add=function(k,v){a.push(k+"="+encodeURIComponent(v))};
+  if(S.q)add("q",S.q);if(S.sort!=="worth")add("sort",S.sort);if(S.topic!=="all")add("topic",S.topic);if(S.kind!=="all")add("kind",S.kind);if(S.done!=="all")add("done",S.done);
+  if(S.when!=="all")add("when",S.when);if(S.worth!=="any")add("worth",S.worth);if(S.who.length)add("who",S.who.join(","));if(S.nw)add("nw",1);if(S.ended)add("ended",1);
+  if(S.cv!=="all")add("chart",S.cv);if(S.rate!==C.top)add("rate",S.rate);if(CC==="us"&&S.fs!=="single")add("fs",S.fs);return a.join("&")}
+function parseQ(qs){var p={};qs.split("&").forEach(function(kv){var i=kv.indexOf("=");if(i>0){try{p[kv.slice(0,i)]=decodeURIComponent(kv.slice(i+1).replace(/\+/g," "))}catch(e){}}});return p}
+function fromQuery(qs){var p=parseQ(qs);reset();
+  S.q=p.q||"";if(["soon","az","code"].indexOf(p.sort)>=0)S.sort=p.sort;if(p.topic&&TOPICS.indexOf(p.topic)>=0)S.topic=p.topic;if(p.kind&&KINDS.indexOf(p.kind)>=0)S.kind=p.kind;
+  if(p.done&&C.done.some(function(d){return d[0]===p.done}))S.done=p.done;if(p.when&&(p.when==="any"||(/^\d+$/.test(p.when)&&+p.when<DLS.length)))S.when=p.when;
+  if(["hi","mid","lo","dep"].indexOf(p.worth)>=0)S.worth=p.worth;S.who=p.who?p.who.split(",").filter(function(w){return WHO.indexOf(w)>=0}):[];S.nw=p.nw==="1";S.ended=p.ended==="1";
+  S.cv=["rel","cr"].indexOf(p.chart)>=0?p.chart:"all";if(CC==="us")S.fs=C.brk[p.fs]?p.fs:"single";
+  var r=parseFloat(p.rate);applyRate(C.rates.indexOf(r)>=0?r:C.top);
+  S.panel=S.kind!=="all"||S.done!=="all"||S.worth!=="any"||S.who.length>0||S.nw||S.ended;S.shown=40}
+function syncUrl(){var qs=toQuery(),nh="#/"+CC+"/"+(qs?"?"+qs:"");if(location.hash!==nh){try{history.replaceState(null,"",location.pathname+location.search+nh)}catch(e){}}lastSynced=location.hash}
 var saveList=function(){ls.set(LIST.key,JSON.stringify(LIST.slice()))};
 var saveS=function(){try{sessionStorage.setItem("underline-s-"+CC,JSON.stringify(S))}catch(e){}};
 var toast=function(m){var t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove("on")},1800)};
@@ -637,10 +695,12 @@ function nav(route){
   h+='<a href="'+R()+'" data-nav="all" class="'+(route==="home"&&S.sort!=="az"&&S.when!=="0"?"on":"")+'">'+C.allLink+'</a>';
   h+='<a href="'+R()+'" data-nav="az" class="'+(route==="home"&&S.sort==="az"&&S.when!=="0"?"on":"")+'">A to Z</a>';
   h+='<a href="'+R()+'" data-nav="dec" class="'+(route==="home"&&S.when==="0"?"on":"")+'">'+(CC==="sg"?"31 December":"December 31")+'</a>';
+  if(CC==="sg")h+='<a href="'+R("calculator")+'" class="'+(route==="calc"?"on":"")+'">Calculator</a>';
   h+='<a href="'+R("2027")+'" class="'+(route==="y27"?"on":"")+'">'+C.y27+'</a>';
   h+='<a class="mine '+(route==="mine"?"on":"")+'" href="'+R("my-list")+'">My list <b>'+(LIST.length||"")+'</b></a></div>';
   $("#nav").innerHTML=h;
   document.querySelectorAll("[data-nav]").forEach(function(a){a.onclick=function(){var k=a.getAttribute("data-nav");var keepQ=S.q;reset();if(k==="az")S.sort="az";if(k==="dec"){S.when="0";S.sort="worth"}homeY=0;saveS();if(lastRoute==="home"){render();setTimeout(function(){var l=$(".res");if(l&&k!=="all")l.scrollIntoView({block:"start"})},0);return false}}});
+  var lg=$(".logo");if(lg)lg.onclick=function(){reset();S.panel=false;homeY=0;saveS()};
   document.querySelectorAll("[data-cc]").forEach(function(b){b.onclick=function(){var c=b.getAttribute("data-cc");if(c===CC)return;location.hash="#/"+c+"/";toast("Showing "+CFG[c].name)}});
 }
 function filtered(skip){
@@ -669,14 +729,26 @@ function filtered(skip){
   return out;
 }
 var xp=function(v){return Math.max(0,Math.min(1,(Math.log10(Math.max(v,C.xr[0]))-XMIN)/(XMAX-XMIN)))};
+var CH={xq:xp};
+var tickTxt=function(v){return v>=1e6?C.cur+(v/1e6)+"M":v>=1e3?C.cur+(v/1e3)+"k":C.cur+v};
+function chartRange(pts){
+  if(S.cv!=="cr"||!pts.length)return {r:C.xr,ticks:C.ticks};
+  var vs=pts.map(function(b){return b.u}),lo=Math.min.apply(0,vs),hi=Math.max.apply(0,vs),pad=hi/lo<3?3:1.5;lo=lo/pad;hi=hi*pad;
+  var t=[];for(var p=Math.floor(Math.log10(lo));Math.pow(10,p)<=hi;p++)[1,2,5].forEach(function(m){var v=m*Math.pow(10,p);if(v>=lo&&v<=hi)t.push([v,tickTxt(v)])});
+  return {r:[lo,hi],ticks:t};
+}
 function scaleSvg(view,W){
   var H=W<600?150:200,base=H-30,ids={};view.forEach(function(b){ids[b.i]=1});
-  var pts=D.filter(function(b){return b.u>0&&b.s!=="ended"}).sort(function(a,b){return a.u-b.u});
-  var bins={},dots="",sz=CC==="sg"?11:7,st=sz+2;
-  pts.forEach(function(b){var bx=Math.round(xp(b.u)*(W-12)/st);bins[bx]=(bins[bx]||0)+1;var cx=bx*st+6,cy=base-8-(bins[bx]-1)*st;
-    dots+='<rect class="dot" data-i="'+b.i+'" x="'+(cx-sz/2)+'" y="'+(cy-sz/2)+'" width="'+sz+'" height="'+sz+'" fill="'+(ids[b.i]?"var(--ink)":"var(--rule)")+'"><title>'+esc(b.n)+": up to "+money(b.u)+'</title></rect>'});
+  var pts=D.filter(function(b){return b.u>0&&b.s!=="ended"&&(S.cv==="all"||(S.cv==="cr")===isCr(b))}).sort(function(a,b){return a.u-b.u});
+  var cr=chartRange(pts),lo=Math.log10(cr.r[0]),hi=Math.log10(cr.r[1]);
+  CH.xq=function(v){return Math.max(0,Math.min(1,(Math.log10(Math.max(v,cr.r[0]))-lo)/(hi-lo)))};
+  var bins={},dots="",sz=CC==="sg"?11:7,st=sz+2;CH.n=pts.length;CH.on=pts.filter(function(b){return ids[b.i]}).length;
+  pts.forEach(function(b){var bx=Math.round(CH.xq(b.u)*(W-12)/st);bins[bx]=(bins[bx]||0)+1;var cx=bx*st+6,cy=base-8-(bins[bx]-1)*st,on=!!ids[b.i];
+    var tt='<title>'+esc(b.n)+": up to "+money(b.u)+(isCr(b)?" (dollar for dollar)":"")+'</title>';
+    dots+=isCr(b)?'<circle class="dot cr" data-i="'+b.i+'" cx="'+cx+'" cy="'+cy+'" r="'+(sz/2+1)+'" fill="'+(on?"var(--gold)":"none")+'" stroke="'+(on?"var(--ink)":"var(--rule)")+'" stroke-width="1.6">'+tt+'</circle>':
+      '<rect class="dot" data-i="'+b.i+'" x="'+(cx-sz/2)+'" y="'+(cy-sz/2)+'" width="'+sz+'" height="'+sz+'" fill="'+(on?"var(--ink)":"var(--rule)")+'">'+tt+'</rect>'});
   var t="";
-  C.ticks.forEach(function(k){var x=6+xp(k[0])*(W-12);t+='<line x1="'+x+'" x2="'+x+'" y1="'+base+'" y2="'+(base+5)+'" stroke="var(--muted)"/><text x="'+x+'" y="'+(base+20)+'" text-anchor="middle">'+k[1]+'</text>'});
+  cr.ticks.forEach(function(k){var x=6+CH.xq(k[0])*(W-12);t+='<line x1="'+x+'" x2="'+x+'" y1="'+base+'" y2="'+(base+5)+'" stroke="var(--muted)"/><text x="'+x+'" y="'+(base+20)+'" text-anchor="middle">'+k[1]+'</text>'});
   return '<svg viewBox="0 0 '+W+' '+H+'" width="'+W+'" height="'+H+'" id="sc" role="img" aria-label="Each '+C.noun+' with a figure, placed on a log scale">'+'<line x1="0" x2="'+W+'" y1="'+base+'" y2="'+base+'" stroke="var(--ink)" stroke-width="1.5"/>'+t+dots+'<g id="pin"></g></svg>';
 }
 function miniSvg(b){if(!(b.u>0))return"";var x=Math.round(xp(b.u)*76)+2;return '<svg viewBox="0 0 80 28" aria-hidden="true"><line x1="0" x2="80" y1="20" y2="20" stroke="var(--ink)" stroke-width="1.5"/><line x1="'+x+'" x2="'+x+'" y1="3" y2="20" stroke="var(--gold)" stroke-width="2.5"/></svg>'}
@@ -703,11 +775,13 @@ function csvOf(view){
 }
 function download(name,text){var bl=new Blob(["\ufeff"+text],{type:"text/csv;charset=utf-8"});var u=URL.createObjectURL(bl);var a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(u);a.remove()},500)}
 function agentPrompt(view){return "I'm checking which "+C.ask+" apply to me. Below are "+view.length+" items"+(S.who.length?" filtered for: "+S.who.join(", "):"")+", each with its legal basis and official source. Using my last return (attached, or ask me for the figures you need), tell me which apply, what each is worth on my numbers and which need action by 31 December. Don't double count items that share a limit"+(CC==="sg"?" (remember the S$80,000 cap on personal reliefs)":"")+", and say what you'd need to know to be sure.\n\n"+view.map(function(b){return "- "+b.n+" ("+b.law+")"+(b.u?", up to "+money(b.u):"")+(b.dl&&b.dl!=="automatic"?", deadline "+b.dl:"")+": "+b.src}).join("\n")}
-function rateSel(){return '<label class="rsel">at <select id="rate" aria-label="Your tax rate">'+C.rates.slice().reverse().map(function(r){return '<option value="'+r+'"'+(r===S.rate?" selected":"")+'>'+r+'%'+(r===C.top?" ("+C.rateName+")":"")+'</option>'}).join("")+'</select></label>'}
+function rateSel(){
+  var fs=CC==="us"?'<label class="rsel">filing as <select id="fs" aria-label="Filing status">'+Object.keys(C.fsNames).map(function(k){return '<option value="'+k+'"'+(k===S.fs?" selected":"")+'>'+C.fsNames[k]+'</option>'}).join("")+'</select></label> ':"";
+  return fs+'<label class="rsel">at <select id="rate" aria-label="Your tax rate">'+C.rates.slice().reverse().map(function(r){return '<option value="'+r+'"'+(r===S.rate?" selected":"")+'>'+r+'% \u00b7 '+rangeTxt(r)+(r===C.top?" (top)":"")+'</option>'}).join("")+'</select></label>'}
 function home(){
   var view=filtered(),cnt=CUR.length,fig=view.filter(function(b){return b.u>0}).length,figAll=CUR.filter(function(b){return b.u>0}).length;
-  var h='<section class="hero"><div class="tagl"><u>You</u> earned it. <u>Keep</u> <u>it.</u></div><h1>'+C.h1+'</h1><p class="lede">'+C.lede(cnt,CUR.filter(function(b){return b.di===0}).length)+'</p>';
-  h+='<div class="plate scale"><header><b>The most each can save in a year, '+rateSel()+'</b><span id="sc-note">'+fig+' of '+figAll+' with a figure match your filters. Pick one to see it.</span></header><div class="ruler" id="ruler"></div></div>';
+  var h='<section class="hero"><div class="tagl"><u>You</u> earned it. <u>Keep</u> <u>it.</u></div><h1>'+C.h1+'</h1><p class="lede">'+C.lede(cnt,CUR.filter(function(b){return b.di===0}).length)+'</p>'+(CC==="sg"?'<p class="cta"><a class="btn" href="'+R("calculator")+'">Estimate your own tax</a></p>':'');
+  h+='<div class="plate scale"><header><b>The most each can save in a year, '+rateSel()+'</b><span id="sc-note">'+fig+' of '+figAll+' with a figure match your filters. Pick one to see it.</span></header><div class="cv" role="group" aria-label="Chart view"><button data-cv="all" aria-pressed="'+(S.cv==="all")+'">Everything</button><button data-cv="rel" aria-pressed="'+(S.cv==="rel")+'">'+C.cvRel+'</button><button data-cv="cr" aria-pressed="'+(S.cv==="cr")+'">'+C.cvCr+'</button><span class="lg"><i class="sq"></i> amount \u00d7 your rate <i class="ci"></i> dollar for dollar</span></div><div class="ruler" id="ruler"></div></div>';
   h+='<div class="rail" style="--n:'+(DLS.length+1)+'">';
   h+='<button class="today" data-when="all" aria-pressed="'+(S.when==="all")+'"><em>Today</em><b>'+cnt+'</b><span>open '+C.nouns+'</span></button>';
   DLS.forEach(function(d,k){var n=CUR.filter(function(b){return b.di===k}).length;var dd=d[0]?daysTo(d[0]):-1;var left=dd>=0?", in "+dd+" days":"";
@@ -731,7 +805,7 @@ function home(){
   h+='</div></div>';
   var filt=nf||S.q||S.topic!=="all"||S.when!=="all";
   var sortTxt={worth:"worth most first",soon:"soonest deadline first",az:"A to Z",code:"by law section"}[S.sort];
-  h+='<div class="res"><span><b>'+view.length+'</b> of '+cnt+' '+C.unit+', '+sortTxt+(S.when!=="all"&&S.when!=="any"?", "+(noDate(+S.when)?DLS[+S.when][2]:"due "+(CC==="sg"?DLS[+S.when][1]:DLS[+S.when][2])):"")+'.'+(filt?' <button class="lnk" id="clear">Clear filters</button>':'')+'</span><span class="acts"><button class="lnk" id="csv">Download these as CSV</button><button class="lnk" id="agent">Copy this list for my AI assistant</button></span></div>';
+  h+='<div class="res"><span><b>'+view.length+'</b> of '+cnt+' '+C.unit+', '+sortTxt+(S.when!=="all"&&S.when!=="any"?", "+(noDate(+S.when)?DLS[+S.when][2]:"due "+(CC==="sg"?DLS[+S.when][1]:DLS[+S.when][2])):"")+'.'+(filt?' <button class="lnk" id="clear">Clear filters</button>':'')+'</span><span class="acts"><button class="lnk" id="share">Copy link to this view</button><button class="lnk" id="csv">Download these as CSV</button><button class="lnk" id="agent">Copy this list for my AI assistant</button></span></div>';
   h+='<div class="plate sheet"><div class="head"><span>On the scale</span><span>'+(CC==="sg"?"Relief":"Break")+'</span><span>Up to, a year</span></div>';
   if(!view.length)h+='<p style="padding:24px 0">Nothing matches these filters. <button class="lnk" id="clear2">Clear them</button> to see every '+C.noun+'.</p>';
   h+=view.slice(0,S.shown).map(row).join("");
@@ -748,7 +822,10 @@ function wireHome(){
   var view=filtered();
   var $q=$("#q");$q.oninput=function(){S.q=$q.value;S.shown=40;saveS();render(true)};
   $("#sort").value=S.sort;$("#sort").onchange=function(e){S.sort=e.target.value;saveS();render(true)};
-  $("#rate").onchange=function(e){var r=parseFloat(e.target.value);applyRate(r);ls.set("underline-rate-"+CC,String(r));render(true);toast("Savings now at "+r+"%")};
+  $("#share").onclick=function(){syncUrl();copy(location.href,"Link copied. It reopens this exact view.")};
+  var fsE=$("#fs");if(fsE)fsE.onchange=function(e){S.fs=e.target.value;ls.set("underline-fs",S.fs);saveS();render(true);toast("Brackets now for "+C.fsNames[S.fs])};
+  document.querySelectorAll("[data-cv]").forEach(function(b){b.onclick=function(){S.cv=b.getAttribute("data-cv");saveS();render(true)}});
+  $("#rate").onchange=function(e){var r=parseFloat(e.target.value);applyRate(r);ls.set("underline-rate-"+CC,String(r));saveS();render(true);toast("Savings now at "+r+"%")};
   $("#more").onclick=function(){S.panel=!S.panel;$("#panel").classList.toggle("on",S.panel);this.setAttribute("aria-expanded",S.panel)};
   document.querySelectorAll("[data-when]").forEach(function(b){b.onclick=function(){var v=b.getAttribute("data-when");S.when=S.when===v&&v!=="all"?"all":v;S.shown=40;saveS();render(true,true)}});
   document.querySelectorAll("[data-topic]").forEach(function(b){b.onclick=function(){S.topic=b.getAttribute("data-topic");S.shown=40;saveS();render(true)}});
@@ -761,10 +838,10 @@ function wireHome(){
   var m=$("#m50");if(m)m.onclick=function(){S.shown+=60;saveS();render(true)};var ma=$("#mall");if(ma)ma.onclick=function(){S.shown=view.length;saveS();render(true)};
   document.querySelectorAll("[data-save]").forEach(function(b){b.onclick=function(e){e.preventDefault();e.stopPropagation();var id=b.getAttribute("data-save"),i=LIST.indexOf(id);if(i>=0)LIST.splice(i,1);else LIST.push(id);saveList();b.setAttribute("aria-pressed",i<0);b.textContent=i<0?"Saved":"Save";nav("home")}});
   wireSuggest();
-  var SW=Math.max(280,Math.floor($("#ruler").clientWidth));$("#ruler").innerHTML=scaleSvg(view,SW);$("#ruler").style.height=$("#sc").height.baseVal.value+"px";var sc=$("#sc");if(sc){sc.onclick=function(e){var t=e.target;if(t.classList&&t.classList.contains("dot"))location.hash=R("b/"+D[+t.getAttribute("data-i")].id)};
-    var pin=function(b){var x=6+xp(b.u)*(SW-12);var yb=$("#sc").height.baseVal.value-30;var right=x>SW*0.6;$("#pin").innerHTML='<line x1="'+x+'" x2="'+x+'" y1="14" y2="'+yb+'" stroke="var(--gold)" stroke-width="3"/><text x="'+(right?x-8:x+8)+'" y="26" text-anchor="'+(right?"end":"start")+'" style="font-size:15px;fill:var(--ink)">'+esc(b.n.length>38?b.n.slice(0,36)+"\u2026":b.n)+'</text><text x="'+(right?x-8:x+8)+'" y="46" text-anchor="'+(right?"end":"start")+'" style="font-size:18px;fill:var(--ink)">up to '+money(b.u)+'</text>'};
+  var SW=Math.max(280,Math.floor($("#ruler").clientWidth));$("#ruler").innerHTML=scaleSvg(view,SW);$("#sc-note").textContent=CH.on+" of "+CH.n+" shown match your filters. Pick one to see it.";$("#ruler").style.height=$("#sc").height.baseVal.value+"px";var sc=$("#sc");if(sc){sc.onclick=function(e){var t=e.target;if(t.classList&&t.classList.contains("dot"))location.hash=R("b/"+D[+t.getAttribute("data-i")].id)};
+    var pin=function(b){var x=6+CH.xq(b.u)*(SW-12);var yb=$("#sc").height.baseVal.value-30;var right=x>SW*(SW<600?0.4:0.6);$("#pin").innerHTML='<line x1="'+x+'" x2="'+x+'" y1="14" y2="'+yb+'" stroke="var(--gold)" stroke-width="3"/><text x="'+(right?x-8:x+8)+'" y="26" text-anchor="'+(right?"end":"start")+'" style="font-size:15px;fill:var(--ink)">'+esc(b.n.length>38?b.n.slice(0,36)+"\u2026":b.n)+'</text><text x="'+(right?x-8:x+8)+'" y="46" text-anchor="'+(right?"end":"start")+'" style="font-size:18px;fill:var(--ink)">up to '+money(b.u)+'</text>'};
     sc.onmouseover=function(e){var t=e.target;if(t.classList&&t.classList.contains("dot"))pin(D[+t.getAttribute("data-i")])};
-    var f=view.filter(function(b){return b.u>0}).sort(function(a,b){return b.u-a.u})[0];if(f)pin(f)}
+    var cand=view.filter(function(b){return b.u>0&&(S.cv==="all"?!isCr(b):(S.cv==="cr")===isCr(b))}).sort(function(a,b){return b.u-a.u});var f=cand[0]||view.filter(function(b){return b.u>0}).sort(function(a,b){return b.u-a.u})[0];if(f)pin(f)}
 }
 function who(b){return b.f.join(", ")}
 function byId(id){return D.filter(function(x){return x.id===id})[0]}
@@ -828,14 +905,127 @@ function mine(){
   if(!rows.length)return h+'<p class="lede">Nothing saved yet for '+C.name+'. Tap Save on any '+C.noun+' and it lands here, stored in this browser only.</p><p><a class="btn" href="'+R()+'">Browse the '+C.nouns+'</a></p></div>';
   h+='<p class="lede">'+rows.length+' saved in this browser for '+C.name+'. <button class="lnk" id="mcsv">Download as CSV</button></p><div class="plate sheet" style="margin-top:24px">'+rows.map(row).join("")+'</div></div>';return h;
 }
+
+/* ---------- Singapore tax calculator (YA 2026, resident individuals) ---------- */
+var CF=[
+ {g:"Your income",f:[
+  {k:"inc",l:"Income in 2025, before any reliefs (S$ a year)",t:"n",h:"Employment income including bonuses, plus business or rental income after expenses."},
+  {k:"age",l:"Your age on 31 December 2025",t:"s",def:"u55",o:[["u55","Below 55"],["a55","55 to 59"],["a60","60 and above"]],h:"Sets your Earned Income Relief, which is automatic."},
+  {k:"eirD",l:"I have a disability that severely affects my ability to work",t:"c",h:"Uses the higher Earned Income Relief (Disability)."}]},
+ {g:"Spouse and children",f:[
+  {k:"sp",l:"Spouse relief",t:"s",def:"0",o:[["0","Not claiming"],["2000","Spouse Relief, S$2,000"],["5500","Spouse Relief (Disability), S$5,500"]],h:"Your spouse earned S$8,000 or less in 2025, or has a disability."},
+  {k:"qcr",l:"Children for Qualifying Child Relief (S$4,000 each)",t:"n",max:12,h:"Count each child you claim for. Parents can split it, but the total per child stays S$4,000."},
+  {k:"qcrD",l:"Children with a disability, Child Relief (S$7,500 each)",t:"n",max:12},
+  {k:"wm",l:"Working mother: Singaporean children born from 2024 (up to 4)",t:"n",max:4,h:"WMCR is S$8,000 for the 1st, S$10,000 for the 2nd and S$12,000 for the 3rd and later child."},
+  {k:"wmx",l:"Working mother: WMCR for older children (S$)",t:"n",h:"For children born before 2024 it is 15%, 20% or 25% of your earned income by child order. Work it out on IRAS and enter the total."},
+  {k:"gcr",l:"Grandparent Caregiver Relief (S$3,000)",t:"c",h:"Working mothers whose parent or in-law minds a child aged 12 or under."}]},
+ {g:"Parents and siblings",f:[
+  {k:"p1",l:"Parents living with you (S$9,000 each)",t:"n",max:8},
+  {k:"p2",l:"Parents living elsewhere, you spent S$2,000+ (S$5,500 each)",t:"n",max:8},
+  {k:"p3",l:"Parents with a disability, living with you (S$14,000 each)",t:"n",max:8},
+  {k:"p4",l:"Parents with a disability, living elsewhere (S$10,000 each)",t:"n",max:8},
+  {k:"sib",l:"Siblings with a disability (S$5,500 each)",t:"n",max:8}]},
+ {g:"CPF and retirement",f:[
+  {k:"cpf",l:"Your compulsory CPF contributions in 2025 (S$)",t:"n",est:true,h:"Automatic for CPF-contributing employees. Capped at S$20,400 here."},
+  {k:"cpfS",l:"Self-employed MediSave or voluntary CPF (S$)",t:"n",h:"Capped at the lowest of 37% of income or S$37,740."},
+  {k:"topS",l:"CPF cash top-up to your own accounts (S$, max 8,000)",t:"n"},
+  {k:"topF",l:"CPF cash top-up for family members (S$, max 8,000)",t:"n"},
+  {k:"srs",l:"SRS contributions in 2025 (S$)",t:"n",h:"Capped at S$15,300, or S$35,700 if you are a foreigner."},
+  {k:"fr",l:"I am not a Singapore Citizen or PR (higher SRS cap)",t:"c"}]},
+ {g:"Insurance and National Service",f:[
+  {k:"life",l:"Life insurance premiums paid (S$)",t:"n",h:"Only counts if your CPF contributions were under S$5,000."},
+  {k:"lifeS",l:"Sum insured (S$, optional)",t:"n",h:"Relief is also limited to 7% of the sum insured."},
+  {k:"nsS",l:"NSman Self Relief",t:"s",def:"0",o:[["0","Not an NSman"],["1500","S$1,500"],["3000","S$3,000"],["3500","S$3,500"],["5000","S$5,000"]],h:"Automatic. IRAS sets it from your NS record."},
+  {k:"nsW",l:"NSman Wife Relief (S$750)",t:"c"},
+  {k:"nsP",l:"NSman Parent Relief: parents claiming (S$750 each)",t:"n",max:2}]},
+ {g:"Giving, rebates and anything else",f:[
+  {k:"don",l:"Donations to approved charities (IPCs) in 2025 (S$)",t:"n",h:"Deducted at 250% from your income, outside the S$80,000 cap."},
+  {k:"ptr",l:"Parenthood Tax Rebate available this year (S$)",t:"n",h:"S$5,000 for a 1st child born from 2024, S$10,000 for the 2nd, S$20,000 for the 3rd and later. Your share if you split it. Used against tax, not income."},
+  {k:"oth",l:"Other reliefs you are entitled to (S$)",t:"n",h:"Anything else from the IRAS list, such as relief for your own or your spouse\u2019s other claims."}]}
+];
+var CFL=[];CF.forEach(function(g){g.f.forEach(function(f){CFL.push(f)})});
+var CV={};CFL.forEach(function(f){CV[f.k]=f.t==="c"?false:(f.def||"")});
+var nv=function(x){x=parseFloat(x);return isFinite(x)&&x>0?x:0};
+function calc(v){
+  var inc=nv(v.inc),rel=[],add=function(n,a,note){a=Math.round(a);if(a>0)rel.push({n:n,a:a,note:note||""})};
+  var ei={u55:1000,a55:6000,a60:8000},eiD={u55:4000,a55:10000,a60:12000},ag=v.age||"u55";
+  add(v.eirD?"Earned Income Relief (Disability)":"Earned Income Relief",Math.min(inc,(v.eirD?eiD:ei)[ag]),"limited to what you earned");
+  if(v.sp==="2000")add("Spouse Relief",2000);if(v.sp==="5500")add("Spouse Relief (Disability)",5500);
+  add("Qualifying Child Relief",4000*Math.floor(nv(v.qcr)));add("Child Relief (Disability)",7500*Math.floor(nv(v.qcrD)));
+  var n=Math.min(4,Math.floor(nv(v.wm))),wa=[8000,10000,12000,12000],w=0;for(var i=0;i<n;i++)w+=wa[i];add("Working Mother\u2019s Child Relief (born 2024 or later)",w);
+  add("Working Mother\u2019s Child Relief (older children)",nv(v.wmx));
+  if(v.gcr)add("Grandparent Caregiver Relief",3000);
+  add("Parent Relief (living with you)",9000*Math.floor(nv(v.p1)));add("Parent Relief (living elsewhere)",5500*Math.floor(nv(v.p2)));
+  add("Parent Relief (Disability, living with you)",14000*Math.floor(nv(v.p3)));add("Parent Relief (Disability, living elsewhere)",10000*Math.floor(nv(v.p4)));
+  add("Sibling Relief (Disability)",5500*Math.floor(nv(v.sib)));
+  var cpf=Math.min(nv(v.cpf),20400),cpfS=Math.min(nv(v.cpfS),37740,0.37*inc);
+  add("CPF Relief for employees",cpf,"capped at S$20,400");add("CPF Relief for the self-employed",cpfS,"capped at 37% of income and S$37,740");
+  add("CPF Cash Top-up Relief (yourself)",Math.min(nv(v.topS),8000),"capped at S$8,000");add("CPF Cash Top-up Relief (family)",Math.min(nv(v.topF),8000),"capped at S$8,000");
+  add("SRS Relief",Math.min(nv(v.srs),v.fr?35700:15300),"capped at "+(v.fr?"S$35,700":"S$15,300"));
+  var lim=5000-(nv(v.cpf)+nv(v.cpfS));if(lim>0){var la=Math.min(nv(v.life),lim);if(nv(v.lifeS)>0)la=Math.min(la,0.07*nv(v.lifeS));add("Life Insurance Relief",la,"limited by CPF and 7% of sum insured")}
+  add("NSman Self Relief",nv(v.nsS));if(v.nsW)add("NSman Wife Relief",750);add("NSman Parent Relief",750*Math.min(2,Math.floor(nv(v.nsP))));
+  add("Other reliefs (your entry)",nv(v.oth));
+  var total=0;rel.forEach(function(r){total+=r.a});var allowed=Math.min(total,80000);
+  var don=nv(v.don),dd=2.5*don,assess=Math.max(0,inc-dd),charge=Math.max(0,assess-allowed);
+  var brk=C.brk,before=taxOn(inc,brk),gross=taxOn(charge,brk),ptr=Math.min(nv(v.ptr),gross),net=gross-ptr;
+  var mb=0;for(var j=0;j<brk.length;j++){if(charge<=brk[j][0]){mb=brk[j][1];break}}
+  return {inc:inc,rel:rel,total:total,allowed:allowed,over:total-allowed,don:don,dd:dd,assess:assess,charge:charge,before:before,gross:gross,ptr:ptr,net:net,saved:before-net,mb:mb};
+}
+function calcQuery(){var a=[];CFL.forEach(function(f){var x=CV[f.k];if(f.t==="c"){if(x)a.push(f.k+"=1")}else if(x!==""&&x!==(f.def||""))a.push(f.k+"="+encodeURIComponent(x))});return a.join("&")}
+function calcFromQuery(qs){var p=parseQ(qs);CFL.forEach(function(f){var x=p[f.k];if(f.t==="c")CV[f.k]=x==="1";else if(f.t==="s")CV[f.k]=f.o.some(function(o){return o[0]===x})?x:(f.def||"");else CV[f.k]=x!=null&&isFinite(parseFloat(x))&&parseFloat(x)>=0?String(parseFloat(x)):""})}
+function calcSync(){var q=calcQuery(),nh="#/sg/calculator"+(q?"?"+q:"");if(location.hash!==nh){try{history.replaceState(null,"",location.pathname+location.search+nh)}catch(e){}}lastSynced=location.hash}
+function calcField(f){
+  var id="c_"+f.k,v=CV[f.k],h='<div class="cf'+(f.t==="c"?" chk":"")+'"><label for="'+id+'">'+(f.t==="c"?"":esc(f.l))+'</label>';
+  if(f.t==="n")h+='<div class="nin"><span>S$</span><input id="'+id+'" data-k="'+f.k+'" type="number" inputmode="decimal" min="0"'+(f.max?' max="'+f.max+'" step="1"':'')+' value="'+esc(v)+'" placeholder="0">'+(f.est?'<button type="button" class="lnk" id="cpfest">Estimate</button>':'')+'</div>';
+  else if(f.t==="s")h+='<select id="'+id+'" data-k="'+f.k+'">'+f.o.map(function(o){return '<option value="'+o[0]+'"'+(o[0]===v?" selected":"")+'>'+esc(o[1])+'</option>'}).join("")+'</select>';
+  else h=h.replace('<label for="'+id+'"></label>','')+'<label class="cb" for="'+id+'"><input id="'+id+'" data-k="'+f.k+'" type="checkbox"'+(v?" checked":"")+'> '+esc(f.l)+'</label>';
+  if(f.h)h+='<p class="fh">'+esc(f.h)+'</p>';
+  return h+'</div>'}
+function calcPage(){
+  var h='<div class="page calc"><div class="crumb"><a href="'+R()+'">Underline</a> &nbsp;/&nbsp; Calculator</div><h1>Estimate your Singapore tax</h1><p class="lede">Enter your 2025 income and the reliefs you claim. We apply the S$80,000 relief cap and IRAS\u2019s resident tax rates for YA 2026, then show your tax with and without them. <b>This is an estimate, not tax advice.</b> Your Notice of Assessment is what counts.</p>';
+  h+='<div class="cgrid"><form class="cform" id="cform" onsubmit="return false">';
+  CF.forEach(function(g){h+='<fieldset class="plate"><legend>'+g.g+'</legend>'+g.f.map(calcField).join("")+'</fieldset>'});
+  h+='<p class="acts2"><button type="button" class="lnk" id="cshare">Copy link to my numbers</button><button type="button" class="lnk" id="creset">Start over</button></p></form>';
+  h+='<aside class="cout plate" id="cout" aria-live="polite"></aside></div>';
+  h+='<details class="plate rates"><summary>YA 2026 resident tax rates (IRAS)</summary><table><tr><th>Chargeable income</th><th>Rate</th></tr>'+C.brk.map(function(b,i){var lo=i?C.brk[i-1][0]:0;return '<tr><td>'+(b[0]===Infinity?"Over "+money(lo):(i?money(lo+1)+" to "+money(b[0]):"First "+money(b[0])))+'</td><td>'+b[1]+'%</td></tr>'}).join("")+'</table><p class="note">Source: <a href="https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates" target="_blank" rel="noopener">IRAS individual income tax rates</a>, rates from YA 2024 onwards. No Personal Income Tax Rebate applies for YA 2026. Non-residents are taxed differently and are not covered.</p></details>';
+  h+='<p class="note">Limits: earned income and relief amounts are the YA 2026 figures on the IRAS pages linked from each relief. The calculator does not check whether you qualify, does not model every IRAS rule (for example the S$50,000 cap per child on QCR plus WMCR, or NSman Self versus Parent relief when both apply), and treats all income as taxable at resident rates.</p></div>';
+  return h}
+function calcOut(){
+  var o=calc(CV),el=$("#cout");if(!el)return;
+  if(!o.inc){el.innerHTML='<small>Estimate, YA 2026</small><p class="empty">Enter your 2025 income on the left and your tax appears here.</p>';return}
+  var kv=function(a,b,cls){return '<div class="kv '+(cls||"")+'"><span>'+a+'</span><b>'+b+'</b></div>'};
+  var h='<small>Estimate, YA 2026</small><div class="big3"><div><span>Tax with no reliefs</span><b>'+money(o.before)+'</b></div><div><span>Tax with your reliefs</span><b>'+money(o.net)+'</b></div><div class="sv"><span>You save</span><b>'+money(o.saved)+'</b></div></div>';
+  h+=kv("Income",money(o.inc));
+  if(o.dd>0)h+=kv("Donation deduction (250% of "+money(o.don)+")","\u2212 "+money(o.dd));
+  h+=kv("Reliefs you claimed",money(o.total));
+  if(o.over>0)h+=kv("Lost to the S$80,000 cap","\u2212 "+money(o.over),"warn");
+  h+=kv("Reliefs allowed","\u2212 "+money(o.allowed));
+  h+=kv("Chargeable income",money(o.charge),"strong");
+  h+=kv("Tax on that income",money(o.gross));
+  if(o.ptr>0)h+=kv("Parenthood Tax Rebate used","\u2212 "+money(o.ptr));
+  h+=kv("Tax payable",money(o.net),"strong");
+  h+='<p class="eff">Effective rate '+(o.inc?(o.net/o.inc*100).toFixed(1):0)+'% (was '+(o.before/o.inc*100).toFixed(1)+'%). Your top slice is taxed at '+o.mb+'%.</p>';
+  if(o.over>0)h+='<p class="eff warn">You are '+money(o.over)+' over the S$80,000 cap, so that part of your claims earns nothing. Consider letting a spouse or sibling claim shareable reliefs such as Parent Relief.</p>';
+  if(o.ptr<nv(CV.ptr))h+='<p class="eff">Only '+money(o.ptr)+' of the rebate was needed this year. IRAS carries the rest forward.</p>';
+  if(o.rel.length){h+='<table class="rl"><tr><th>Relief</th><th>Amount</th></tr>'+o.rel.map(function(r){return '<tr><td>'+esc(r.n)+'</td><td>'+money(r.a)+'</td></tr>'}).join("")+'</table>'}
+  h+='<p class="note">Estimate only. Based on the figures you entered and YA 2026 rules; IRAS\u2019s assessment of your return decides your actual tax.</p>';
+  el.innerHTML=h}
+function wireCalc(){
+  var read=function(){CFL.forEach(function(f){var e=$("#c_"+f.k);CV[f.k]=f.t==="c"?e.checked:e.value})};
+  var upd=function(){read();calcOut();calcSync()};
+  document.querySelectorAll("#cform [data-k]").forEach(function(e){e.oninput=upd;e.onchange=upd});
+  var est=$("#cpfest");if(est)est.onclick=function(){var inc=nv($("#c_inc").value);$("#c_cpf").value=Math.round(Math.min(inc,102000)*0.2)||"";upd();toast("About 20% of pay, up to S$20,400. Lower if you are over 55.")};
+  $("#cshare").onclick=function(){upd();copy(location.href,"Link copied. It reopens these numbers.")};
+  $("#creset").onclick=function(){CFL.forEach(function(f){CV[f.k]=f.t==="c"?false:(f.def||"")});render(true);calcSync()};
+  calcOut();calcSync()}
 /* ---------- Router: #/us/..., #/sg/...; old #/b/<id>, #/2027, #/my-list go to /us ---------- */
 function route(){
-  var h=location.hash||"";
+  var h=location.hash||"",qi=h.indexOf("?"),query=qi>=0?h.slice(qi+1):"";if(qi>=0)h=h.slice(0,qi);
   var legacy=/^#\/(b\/.+|2027|my-list)$/.exec(h);
   if(legacy){location.replace("#/us/"+legacy[1]);return null}
   var m=/^#\/([a-z]{2})(\/(.*))?$/.exec(h);
   if(!m||!CFG[m[1]]){var saved=ls.get("underline-country","us");if(!CFG[saved])saved="us";location.replace("#/"+saved+"/");return null}
-  return {cc:m[1],rest:m[3]||""};
+  return {cc:m[1],rest:m[3]||"",query:query};
 }
 var lastRoute="",cameFromHome=false;
 function render(keepScroll,toRail){
@@ -843,17 +1033,20 @@ function render(keepScroll,toRail){
   var prevRoute=lastRoute,prevCC=CC;
   if(prevRoute==="home"&&keepScroll!==true)homeY=window.scrollY;
   setCountry(r.cc);
-  var m,rt,html,y=window.scrollY;
-  if(m=/^b\/(.+)$/.exec(r.rest)){rt="detail";html=detail(decodeURIComponent(m[1]))}
+  var m,rt,html,y=window.scrollY,fresh=location.hash!==lastSynced;
+  if(r.rest==="calculator"&&CC!=="sg"){location.replace(R());return}
+  if(r.rest==="calculator"){rt="calc";if(r.query&&fresh)calcFromQuery(r.query);html=calcPage()}
+  else if(m=/^b\/(.+)$/.exec(r.rest)){rt="detail";html=detail(decodeURIComponent(m[1]))}
   else if(r.rest==="2027"){rt="y27";html=y27()}
   else if(r.rest==="my-list"){rt="mine";html=mine()}
-  else{rt="home";html=home()}
+  else{rt="home";if(r.query&&fresh)fromQuery(r.query);html=home()}
   var act=document.activeElement&&document.activeElement.id==="q";var pos=act?document.activeElement.selectionStart:0;
   $("#app").innerHTML=html;nav(rt);$("#foot").innerHTML=C.foot;document.documentElement.lang=CC==="sg"?"en-SG":"en";
-  if(rt==="home"){wireHome();if(act){var q=$("#q");q.focus();q.setSelectionRange(pos,pos)}}
+  if(rt==="calc")wireCalc();
+  if(rt==="home"){wireHome();syncUrl();if(act){var q=$("#q");q.focus();q.setSelectionRange(pos,pos)}}
   if(rt==="detail"){cameFromHome=prevRoute==="home"&&prevCC===CC;wireDetail(decodeURIComponent(m[1]))}
   if(rt==="mine"){var mc=$("#mcsv");if(mc)mc.onclick=function(){download("underline-my-list-"+CC+".csv",csvOf(LIST.map(byId).filter(Boolean)))};document.querySelectorAll("[data-save]").forEach(function(b){b.onclick=function(e){e.preventDefault();e.stopPropagation();var i=LIST.indexOf(b.getAttribute("data-save"));if(i>=0)LIST.splice(i,1);saveList();render(true)}})}
-  var t={detail:"",y27:C.y27Title+" | ",mine:"My list | ",home:""}[rt];
+  var t={detail:"",y27:C.y27Title+" | ",mine:"My list | ",home:"",calc:"Tax calculator (YA 2026) | "}[rt];
   document.title=rt==="detail"?((byId(decodeURIComponent(m[1]))||{n:"Not found"}).n+" ("+C.yearTxt+") | Underline"):t+C.title;
   if(keepScroll===true){window.scrollTo(0,y)}
   else if(rt==="home"&&prevRoute!=="home"&&prevCC===CC&&homeY){window.scrollTo(0,homeY)}
@@ -862,6 +1055,7 @@ function render(keepScroll,toRail){
 }
 window.addEventListener("hashchange",function(){render()});var rz;window.addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(function(){if(($("#ruler")||{}).clientWidth&&Math.abs($("#ruler").clientWidth-$("#sc").width.baseVal.value)>20)render(true)},200)});
 render();
+window.UL={calc:function(v){var base={};CFL.forEach(function(f){base[f.k]=f.t==="c"?false:(f.def||"")});for(var k in v)base[k]=v[k];if(CC!=="sg")setCountry("sg");return calc(base)},taxOn:taxOn,sg:CFG.sg.brk};
 })();
 
 </script>
