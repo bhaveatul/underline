@@ -1,0 +1,1421 @@
+{
+ "meta": {
+  "country": "SG",
+  "ya": 2026,
+  "income_year": 2025,
+  "top_rate_pct": 24,
+  "built": "2026-12-06",
+  "rate_source": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-residency-and-tax-rates/individual-income-tax-rates",
+  "sources": [
+   "iras.gov.sg",
+   "sso.agc.gov.sg (Income Tax Act 1947)",
+   "singaporebudget.gov.sg (Budget 2026 Annex H-1)"
+  ],
+  "counts": {
+   "total": 30,
+   "current": 25,
+   "ended": 5,
+   "verified": 30
+  },
+  "note": "Saves up to = relief amount x 24% top resident rate (YA 2024 onwards); rebates are dollar for dollar. Estimates, before the S$80,000 relief cap."
+ },
+ "items": [
+  {
+   "id": "earned-income-relief",
+   "n": "Earned Income Relief",
+   "t": "Work and income",
+   "k": "Relief",
+   "d": "Automatic",
+   "f": [
+    "Employee",
+    "Self-employed",
+    "Aged 55+"
+   ],
+   "u": 1920,
+   "b": 8000,
+   "r": 24,
+   "dl": "",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "A flat relief for everyone who earns income from a job or a business, and it grows from age 55.",
+   "df": "",
+   "who": "Anyone with taxable earned income from employment, a trade, business, profession or vocation.",
+   "how": "Automatic. IRAS grants it from your income records; nothing to enter.",
+   "mx": "S$1,000 below age 55, S$6,000 at 55 to 59, S$8,000 at 60 and above (never more than what you earned)",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_eir.txt",
+     "phrase": "$1,000",
+     "found": true
+    },
+    {
+     "source": "p_eir.txt",
+     "phrase": "$6,000",
+     "found": true
+    },
+    {
+     "source": "p_eir.txt",
+     "phrase": "$8,000",
+     "found": true
+    },
+    {
+     "source": "p_eir.txt",
+     "phrase": "automatically granted",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "earned-income-relief-disability",
+   "n": "Earned Income Relief (Disability)",
+   "t": "Disability",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Disability",
+    "Employee",
+    "Self-employed"
+   ],
+   "u": 2880,
+   "b": 12000,
+   "r": 24,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/earned-income-relief",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "A larger earned income relief for people with a disability who still earn income.",
+   "df": "",
+   "who": "Earners who are physically disabled or mentally impaired.",
+   "how": "Claim it once in your Income Tax Return on myTax Portal; IRAS then grants it automatically in later years.",
+   "mx": "S$4,000 below age 55, S$10,000 at 55 to 59, S$12,000 at 60 and above (never more than what you earned)",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_eir.txt",
+     "phrase": "$4,000",
+     "found": true
+    },
+    {
+     "source": "p_eir.txt",
+     "phrase": "$10,000",
+     "found": true
+    },
+    {
+     "source": "p_eir.txt",
+     "phrase": "$12,000",
+     "found": true
+    },
+    {
+     "source": "p_eir.txt",
+     "phrase": "Earned Income Relief (Disability)",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "spouse-relief",
+   "n": "Spouse Relief",
+   "t": "Spouse and children",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Married"
+   ],
+   "u": 480,
+   "b": 2000,
+   "r": 24,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/spouse-relief-spouse-relief-(disability)",
+   "nw": true,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief for supporting a spouse who earned S$8,000 or less in the year. From YA 2026 it also covers wives who pay court-ordered maintenance to a separated husband.",
+   "df": "",
+   "who": "You lived with or supported your spouse in 2025, and your spouse earned no more than S$8,000 that year.",
+   "how": "Claim in your Income Tax Return on myTax Portal. If you had it last year it is pre-filled.",
+   "mx": "S$2,000",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_spouse.txt",
+     "phrase": "$2,000",
+     "found": true
+    },
+    {
+     "source": "p_spouse.txt",
+     "phrase": "$8,000",
+     "found": true
+    },
+    {
+     "source": "p_spouse.txt",
+     "phrase": "From YA 2026 onwards, Spouse Relief and Spouse Relief (Disability) are expanded",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "spouse-relief-disability",
+   "n": "Spouse Relief (Disability)",
+   "t": "Disability",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Married",
+    "Disability",
+    "Caregiver"
+   ],
+   "u": 1320,
+   "b": 5500,
+   "r": 24,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/spouse-relief-spouse-relief-(disability)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "A higher spouse relief when your spouse has a disability, with no income test.",
+   "df": "",
+   "who": "You supported a spouse who is physically disabled or mentally impaired.",
+   "how": "Claim in your Income Tax Return on myTax Portal; pre-filled if allowed last year.",
+   "mx": "S$5,500",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_spouse.txt",
+     "phrase": "$5,500 for your spouse with disability",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "qualifying-child-relief",
+   "n": "Qualifying Child Relief (QCR)",
+   "t": "Spouse and children",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Parent"
+   ],
+   "u": 960,
+   "b": 4000,
+   "r": 24,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/qualifying-child-relief-(qcr)-child-relief-(disability)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief for each child you support who is under 16, or studying full time, and earned S$8,000 or less.",
+   "df": "",
+   "who": "Parents of a child who is under 16 or in full-time study, and whose own income was S$8,000 or less in 2025.",
+   "how": "Claim in your Income Tax Return on myTax Portal. Parents can split it, but the two claims together cannot pass S$4,000 a child.",
+   "mx": "S$4,000 per child (shareable with your spouse)",
+   "per": "per child",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_qcr.txt",
+     "phrase": "$4,000 per child",
+     "found": true
+    },
+    {
+     "source": "p_qcr.txt",
+     "phrase": "$8,000",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "child-relief-disability",
+   "n": "Child Relief (Disability)",
+   "t": "Disability",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Parent",
+    "Disability",
+    "Caregiver"
+   ],
+   "u": 1800,
+   "b": 7500,
+   "r": 24,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/qualifying-child-relief-(qcr)-child-relief-(disability)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "A higher child relief for a child with a disability, with no age or income test.",
+   "df": "",
+   "who": "Parents supporting a child who is physically disabled or mentally impaired.",
+   "how": "Claim in your Income Tax Return on myTax Portal; pre-filled if allowed last year.",
+   "mx": "S$7,500 per child",
+   "per": "per child",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_qcr.txt",
+     "phrase": "$7,500 per child",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "working-mothers-child-relief",
+   "n": "Working Mother's Child Relief (WMCR)",
+   "t": "Spouse and children",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Working mother",
+    "Parent"
+   ],
+   "u": 2880,
+   "b": 12000,
+   "r": 24,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/working-mother's-child-relief-(wmcr)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief for working mothers of Singaporean children. Since YA 2025 it is a fixed amount for children born from 2024 rather than a share of pay.",
+   "df": "",
+   "who": "Married, divorced or widowed working mothers whose child is a Singapore Citizen and meets the QCR conditions.",
+   "how": "Claim it in your Income Tax Return; IRAS works out the amount. Pre-filled if allowed last year.",
+   "mx": "For Singaporean children born or adopted from 1 Jan 2024: S$8,000 (1st), S$10,000 (2nd), S$12,000 (3rd and later). For older children: 15%, 20% or 25% of the mother's earned income. QCR plus WMCR is capped at S$50,000 a child.",
+   "per": "per child",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_wmcr.txt",
+     "phrase": "$8,000",
+     "found": true
+    },
+    {
+     "source": "p_wmcr.txt",
+     "phrase": "$10,000",
+     "found": true
+    },
+    {
+     "source": "p_wmcr.txt",
+     "phrase": "$12,000",
+     "found": true
+    },
+    {
+     "source": "p_wmcr.txt",
+     "phrase": "25% of mother's earned income",
+     "found": true
+    },
+    {
+     "source": "p_wmcr.txt",
+     "phrase": "$50,000 per child",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "parent-relief",
+   "n": "Parent Relief",
+   "t": "Parents and family",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Supporting parents"
+   ],
+   "u": 2160,
+   "b": 9000,
+   "r": 24,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/parent-relief-parent-relief-(disability)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief for supporting your parents, grandparents or in-laws aged 55 or older in Singapore.",
+   "df": "",
+   "who": "You supported a parent, grandparent or in-law who lived in Singapore and earned S$8,000 or less in 2025. Siblings can share it.",
+   "how": "Claim in your Income Tax Return on myTax Portal; pre-filled if allowed last year.",
+   "mx": "S$9,000 per dependant living with you; S$5,500 if they live elsewhere and you spent at least S$2,000 on them",
+   "per": "per parent",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_parent.txt",
+     "phrase": "$9,000 per dependant",
+     "found": true
+    },
+    {
+     "source": "p_parent.txt",
+     "phrase": "$5,500 per dependant",
+     "found": true
+    },
+    {
+     "source": "p_parent.txt",
+     "phrase": "$2,000 or more",
+     "found": true
+    },
+    {
+     "source": "p_parent.txt",
+     "phrase": "$8,000",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "parent-relief-disability",
+   "n": "Parent Relief (Disability)",
+   "t": "Disability",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Supporting parents",
+    "Disability",
+    "Caregiver"
+   ],
+   "u": 3360,
+   "b": 14000,
+   "r": 24,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/parent-relief-parent-relief-(disability)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "A higher parent relief when the parent or grandparent you support has a disability, with no income test.",
+   "df": "",
+   "who": "You supported a parent, grandparent or in-law with a disability.",
+   "how": "Claim in your Income Tax Return on myTax Portal; pre-filled if allowed last year.",
+   "mx": "S$14,000 per dependant living with you; S$10,000 if they live elsewhere",
+   "per": "per parent",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_parent.txt",
+     "phrase": "$14,000 per dependant",
+     "found": true
+    },
+    {
+     "source": "p_parent.txt",
+     "phrase": "$10,000 per dependant",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "grandparent-caregiver-relief",
+   "n": "Grandparent Caregiver Relief",
+   "t": "Parents and family",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Working mother",
+    "Parent"
+   ],
+   "u": 720,
+   "b": 3000,
+   "r": 24,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/grandparent-caregiver-relief",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief for working mothers whose parent or in-law looks after their child aged 12 or under.",
+   "df": "",
+   "who": "Working mothers whose Singapore-resident grandparent caregiver was not working (earned S$8,000 or less) in 2025.",
+   "how": "Claim in your Income Tax Return on myTax Portal; pre-filled if allowed last year.",
+   "mx": "S$3,000",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_gcr.txt",
+     "phrase": "You may claim $3,000",
+     "found": true
+    },
+    {
+     "source": "p_gcr.txt",
+     "phrase": "$8,000",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "sibling-relief-disability",
+   "n": "Sibling Relief (Disability)",
+   "t": "Disability",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Caregiver",
+    "Disability"
+   ],
+   "u": 1320,
+   "b": 5500,
+   "r": 24,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/sibling-relief-(disability)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief for supporting your own or your spouse's sibling who has a disability.",
+   "df": "",
+   "who": "You lived with, or spent at least S$2,000 supporting, a sibling with a disability.",
+   "how": "Claim in your Income Tax Return on myTax Portal; pre-filled if allowed last year.",
+   "mx": "S$5,500 per sibling",
+   "per": "per sibling",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_sibling.txt",
+     "phrase": "You may claim $5,500",
+     "found": true
+    },
+    {
+     "source": "p_sibling.txt",
+     "phrase": "$2,000 or more",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "cpf-relief-employees",
+   "n": "CPF Relief for employees",
+   "t": "CPF and retirement",
+   "k": "Relief",
+   "d": "Automatic",
+   "f": [
+    "Employee"
+   ],
+   "u": 4896,
+   "b": 20400,
+   "r": 24,
+   "dl": "",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund(cpf)-relief-for-employees",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Your own compulsory CPF contributions come off your taxable income.",
+   "df": "",
+   "who": "Singapore Citizen and PR employees making compulsory CPF contributions.",
+   "how": "Automatic, based on your employer's CPF records.",
+   "mx": "Your compulsory employee CPF contributions, which top out around S$20,400 (20% of the S$102,000 annual salary ceiling for 2025)",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_cpfemp.txt",
+     "phrase": "$102,000",
+     "found": true
+    },
+    {
+     "source": "p_cpfemp.txt",
+     "phrase": "$20,400",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "cpf-relief-self-employed",
+   "n": "CPF Relief for the self-employed",
+   "t": "CPF and retirement",
+   "k": "Relief",
+   "d": "Automatic",
+   "f": [
+    "Self-employed"
+   ],
+   "u": 9058,
+   "b": 37740,
+   "r": 24,
+   "dl": "December 31",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund-(cpf)-relief-for-self-employed-employee-who-is-also-self-employed",
+   "nw": true,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "MediSave and voluntary CPF contributions by the self-employed reduce taxable income. The way the cap is worked out changed from YA 2026.",
+   "df": "",
+   "who": "Self-employed people, including those who are also employees, who contribute to MediSave or CPF.",
+   "how": "Compulsory MediSave relief is automatic. Make voluntary contributions by 31 December to count for that year.",
+   "mx": "The lowest of 37% of your net trade income, the CPF annual limit of S$37,740, or what you actually paid",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_cpfself.txt",
+     "phrase": "$37,740",
+     "found": true
+    },
+    {
+     "source": "p_cpfself.txt",
+     "phrase": "37% of your net trade income",
+     "found": true
+    },
+    {
+     "source": "p_cpfself.txt",
+     "phrase": "From YA 2026 onwards",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "cpf-relief-platform-workers",
+   "n": "CPF Relief for platform workers",
+   "t": "CPF and retirement",
+   "k": "Relief",
+   "d": "Automatic",
+   "f": [
+    "Platform worker"
+   ],
+   "u": 0,
+   "b": 0,
+   "r": 0,
+   "dl": "",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund-(cpf)-relief-as-a-platform-worker",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Delivery riders, ride-hail drivers and other platform workers get relief on mandatory and some voluntary CPF contributions.",
+   "df": "",
+   "who": "Platform workers making CPF contributions under the Platform Workers Act.",
+   "how": "Automatically included in your Income Tax Return if you qualify.",
+   "mx": "Depends on your platform income and the phased-in CPF rates",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_cpfplat.txt",
+     "phrase": "It will be automatically included in your Income Tax Return",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "cpf-cash-top-up-relief",
+   "n": "CPF Cash Top-up Relief",
+   "t": "CPF and retirement",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Saver",
+    "Supporting parents"
+   ],
+   "u": 3840,
+   "b": 16000,
+   "r": 24,
+   "dl": "December 31",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund-(cpf)-cash-top-up-relief",
+   "nw": false,
+   "y": 0,
+   "yc": "Top-ups that attract the Matched MediSave Scheme grant stop qualifying from YA 2027 (top-ups made from 1 Jan 2026).",
+   "yu": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund-(cpf)-cash-top-up-relief",
+   "doc": "IRAS",
+   "sm": "Cash top-ups to your own or your family's CPF retirement or MediSave accounts come off your taxable income.",
+   "df": "",
+   "who": "Anyone topping up their own, a parent's, grandparent's, sibling's or spouse's CPF account. Family members must have earned S$8,000 or less the year before.",
+   "how": "Top up through CPF by 31 December; the relief flows to your next return automatically.",
+   "mx": "S$16,000 a year: up to S$8,000 for topping up your own CPF and up to S$8,000 for family members",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_topup.txt",
+     "phrase": "$16,000 (maximum $8,000 for self and maximum $8,000 for family members)",
+     "found": true
+    },
+    {
+     "source": "p_topup.txt",
+     "phrase": "will not qualify for CPF Cash Top-up Relief from YA 2027",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "srs-relief",
+   "n": "Supplementary Retirement Scheme (SRS) Relief",
+   "t": "CPF and retirement",
+   "k": "Relief",
+   "d": "Automatic",
+   "f": [
+    "Saver",
+    "Foreigner",
+    "Employee",
+    "Self-employed"
+   ],
+   "u": 8568,
+   "b": 35700,
+   "r": 24,
+   "dl": "December 31",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/supplementary-retirement-scheme-(srs)-relief",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Money you put into your SRS account comes off your taxable income, and only half of it is taxed when you withdraw at retirement.",
+   "df": "",
+   "who": "Anyone with an SRS account at a bank operator who is a tax resident for the year of relief.",
+   "how": "Contribute by 31 December (check your bank's cut-off). Relief is automatic from your operator's records.",
+   "mx": "S$15,300 a year for Singaporeans and PRs; S$35,700 for foreigners",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_srs.txt",
+     "phrase": "$15,300",
+     "found": true
+    },
+    {
+     "source": "p_srs.txt",
+     "phrase": "$35,700",
+     "found": true
+    },
+    {
+     "source": "p_srs.txt",
+     "phrase": "31 Dec",
+     "found": true
+    },
+    {
+     "source": "p_srs.txt",
+     "phrase": "only 50% of the withdrawals from SRS are taxable",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "life-insurance-relief",
+   "n": "Life Insurance Relief",
+   "t": "Insurance",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Self-employed"
+   ],
+   "u": 1200,
+   "b": 5000,
+   "r": 24,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/life-insurance-relief",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief on life insurance premiums, but only if your CPF contributions for the year were under S$5,000.",
+   "df": "",
+   "who": "People whose compulsory CPF plus self-employed MediSave and voluntary CPF contributions were less than S$5,000, paying premiums on a policy on their own or their spouse's life.",
+   "how": "Claim in your Income Tax Return on myTax Portal; pre-filled if allowed last year.",
+   "mx": "The lowest of the premiums paid, 7% of the sum insured, or S$5,000 minus your CPF contributions",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_life.txt",
+     "phrase": "less than $5,000",
+     "found": true
+    },
+    {
+     "source": "p_life.txt",
+     "phrase": "7% of the life insurance value",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "nsman-self-relief",
+   "n": "NSman Self Relief",
+   "t": "National Service",
+   "k": "Relief",
+   "d": "Automatic",
+   "f": [
+    "NSman"
+   ],
+   "u": 1200,
+   "b": 5000,
+   "r": 24,
+   "dl": "",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/nsman-relief-(self-wife-and-parent)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief for operationally ready national servicemen, bigger if you did NS activities in the year.",
+   "df": "",
+   "who": "NSmen who have completed full-time National Service, with SAF, SPF or SCDF.",
+   "how": "Automatic, from MINDEF, SPF and SCDF records.",
+   "mx": "S$1,500 or S$3,000 for most NSmen; S$3,500 or S$5,000 for key command and staff appointment holders, depending on NS activity in the work year",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_nsman.txt",
+     "phrase": "$1,500",
+     "found": true
+    },
+    {
+     "source": "p_nsman.txt",
+     "phrase": "$3,000",
+     "found": true
+    },
+    {
+     "source": "p_nsman.txt",
+     "phrase": "$3,500",
+     "found": true
+    },
+    {
+     "source": "p_nsman.txt",
+     "phrase": "$5,000",
+     "found": true
+    },
+    {
+     "source": "p_nsman.txt",
+     "phrase": "IRAS will automatically grant this relief",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "nsman-wife-relief",
+   "n": "NSman Wife Relief",
+   "t": "National Service",
+   "k": "Relief",
+   "d": "Automatic",
+   "f": [
+    "NSman family",
+    "Married"
+   ],
+   "u": 180,
+   "b": 750,
+   "r": 24,
+   "dl": "",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/nsman-relief-(self-wife-and-parent)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief for the wife of an NSman, recognising the support she gives.",
+   "df": "",
+   "who": "Singapore Citizen wives (and widows who have not remarried) of NSmen who qualify for NSman Self Relief.",
+   "how": "Automatic.",
+   "mx": "S$750",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_married.txt",
+     "phrase": "NSman Wife Relief of $750",
+     "found": true
+    },
+    {
+     "source": "p_nsman.txt",
+     "phrase": "The amount of relief is $750",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "nsman-parent-relief",
+   "n": "NSman Parent Relief",
+   "t": "National Service",
+   "k": "Relief",
+   "d": "Automatic",
+   "f": [
+    "NSman family",
+    "Supporting parents"
+   ],
+   "u": 180,
+   "b": 750,
+   "r": 24,
+   "dl": "",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/nsman-relief-(self-wife-and-parent)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief for each parent of an NSman.",
+   "df": "",
+   "who": "Singapore Citizen parents of a son who qualifies for NSman Self Relief.",
+   "how": "Automatic. If it is missing, write to IRAS through myTax Mail.",
+   "mx": "S$750 per parent, however many sons serve",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_nsman.txt",
+     "phrase": "The amount of relief for each parent is $750 regardless of the number of children who are NSmen",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "personal-relief-cap",
+   "n": "Personal income tax relief cap",
+   "t": "Limits",
+   "k": "Cap",
+   "d": "Automatic",
+   "f": [
+    "Everyone"
+   ],
+   "u": 0,
+   "b": 80000,
+   "r": 0,
+   "dl": "",
+   "s": "open",
+   "law": "Income Tax Act 1947 s39A",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39A-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "However many reliefs you qualify for, the total you can deduct in a year stops at S$80,000. Donations and rebates sit outside the cap.",
+   "df": "",
+   "who": "Everyone claiming personal reliefs; it bites only for people with large CPF, SRS or WMCR claims.",
+   "how": "Applied automatically on your Notice of Assessment. If you are over, consider letting a spouse or sibling claim shareable reliefs.",
+   "mx": "S$80,000 on all personal reliefs combined",
+   "per": "",
+   "cap": true,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_cap.txt",
+     "phrase": "overall relief cap of $80,000",
+     "found": true
+    },
+    {
+     "source": "law_pr39A.txt",
+     "phrase": "must not exceed $80,000",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "parenthood-tax-rebate",
+   "n": "Parenthood Tax Rebate (PTR)",
+   "t": "Rebates",
+   "k": "Rebate",
+   "d": "You",
+   "f": [
+    "Parent",
+    "Married"
+   ],
+   "u": 20000,
+   "b": 20000,
+   "r": 100,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s42A",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr42A-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/parenthood-tax-rebate-(ptr)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "A one-off rebate per child that comes straight off your tax bill. Whatever you cannot use carries forward until it is used up.",
+   "df": "",
+   "who": "Married, divorced or widowed parents of a Singapore Citizen child; parents can split it.",
+   "how": "Claim once in the Income Tax Return for the year after the child's birth or adoption, on myTax Portal.",
+   "mx": "S$5,000 for a 1st child born from 1 Jan 2024, S$10,000 for the 2nd, S$20,000 for the 3rd and each later child",
+   "per": "per child",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_ptr.txt",
+     "phrase": "up to $20,000 per child",
+     "found": true
+    },
+    {
+     "source": "p_married.txt",
+     "phrase": "1st child: $5,000",
+     "found": true
+    },
+    {
+     "source": "p_married.txt",
+     "phrase": "2nd child: $10,000",
+     "found": true
+    },
+    {
+     "source": "p_married.txt",
+     "phrase": "3rd and subsequent child: $20,000",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "donations-250-deduction",
+   "n": "250% deduction for donations to IPCs",
+   "t": "Giving",
+   "k": "Deduction",
+   "d": "Automatic",
+   "f": [
+    "Donor",
+    "Everyone"
+   ],
+   "u": 0,
+   "b": 0,
+   "r": 0,
+   "dl": "December 31",
+   "s": "open",
+   "law": "Income Tax Act 1947 s37",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr37-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/donations",
+   "nw": false,
+   "y": 0,
+   "yc": "Budget 2026 extends the 250% rate to local donations made from 1 Jan 2027 to 31 Dec 2029.",
+   "yu": "https://www.singaporebudget.gov.sg/assets/budget2026/speeches/fy2026_annexh1.pdf",
+   "doc": "IRAS",
+   "sm": "Give cash, listed shares, land or art to an approved charity (an IPC) or the Government, and deduct two and a half times the gift.",
+   "df": "",
+   "who": "Anyone donating to an approved Institution of a Public Character for local causes, giving their NRIC or FIN to the charity.",
+   "how": "Automatic once the charity reports your NRIC or FIN. Donate by 31 December for that year's deduction.",
+   "mx": "2.5 times what you give; each S$1 donated can cut up to S$0.60 of tax at the 24% rate. Unused deductions carry forward up to 5 years.",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_donations.txt",
+     "phrase": "2.5 times the donation amount",
+     "found": true
+    },
+    {
+     "source": "p_donations.txt",
+     "phrase": "automatically reflected",
+     "found": true
+    },
+    {
+     "source": "annexh1.txt",
+     "phrase": "extended to qualifying local donations",
+     "found": true
+    },
+    {
+     "source": "annexh1.txt",
+     "phrase": "2029",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "overseas-humanitarian-donations",
+   "n": "Overseas humanitarian donations deduction",
+   "t": "Giving",
+   "k": "Deduction",
+   "d": "Automatic",
+   "f": [
+    "Donor"
+   ],
+   "u": 0,
+   "b": 0,
+   "r": 0,
+   "dl": "December 31",
+   "s": "open",
+   "law": "Income Tax Act 1947 s37AB",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr37AB-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/donations",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Cash given to approved overseas emergency relief appeals through designated charities is deductible at 100%.",
+   "df": "",
+   "who": "Donors giving through charities holding a Fund-Raising for Foreign Charitable Purposes permit, between 1 Jan 2025 and 31 Dec 2028.",
+   "how": "Give through a designated charity with your NRIC or FIN; deduction is applied automatically.",
+   "mx": "100% of the donation, capped at 40% of your statutory income",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_donations.txt",
+     "phrase": "100% tax deduction for qualifying cash donations made towards approved overseas emergency humanitarian assistance",
+     "found": true
+    },
+    {
+     "source": "p_donations.txt",
+     "phrase": "40% of the donor's statutory income",
+     "found": true
+    },
+    {
+     "source": "p_donations.txt",
+     "phrase": "31 December 2028",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "rental-deemed-expenses",
+   "n": "15% deemed rental expenses",
+   "t": "Property",
+   "k": "Deduction",
+   "d": "You",
+   "f": [
+    "Landlord"
+   ],
+   "u": 0,
+   "b": 0,
+   "r": 0,
+   "dl": "18 April",
+   "s": "open",
+   "law": "Income Tax Act 1947 s14",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr14-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/deductions-on-rental-expenses",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Landlords can deduct a flat 15% of gross rent instead of adding up receipts, and still claim mortgage interest.",
+   "df": "",
+   "who": "Individuals renting out property in Singapore.",
+   "how": "Pre-filled in the online tax form; keep mortgage interest records for 5 years.",
+   "mx": "15% of gross rent, plus mortgage interest on the rented property",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_rental.txt",
+     "phrase": "15% of the gross rent",
+     "found": true
+    },
+    {
+     "source": "p_rental.txt",
+     "phrase": "mortgage interest",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "personal-income-tax-rebate",
+   "n": "Personal Income Tax Rebate",
+   "t": "Rebates",
+   "k": "Rebate",
+   "d": "Automatic",
+   "f": [
+    "Everyone"
+   ],
+   "u": 200,
+   "b": 200,
+   "r": 100,
+   "dl": "",
+   "s": "ended",
+   "law": "Budget statements (one-off)",
+   "lu": "https://www.singaporebudget.gov.sg/",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/personal-income-tax-rebate",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "A one-off rebate on the tax bill for YA 2024 and YA 2025. Budget 2026 did not repeat it, so there is none for YA 2026.",
+   "df": "",
+   "who": "All tax-resident individuals for YA 2024 and YA 2025.",
+   "how": "Was granted automatically.",
+   "mx": "YA 2025: 60% of tax payable, up to S$200. YA 2024: 50%, up to S$200. None for YA 2026.",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_pitr.txt",
+     "phrase": "60% of tax payable, up to $200",
+     "found": true
+    },
+    {
+     "source": "p_pitr.txt",
+     "phrase": "Years of Assessment (YAs) 2024 and 2025",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "course-fees-relief",
+   "n": "Course Fees Relief",
+   "t": "Work and income",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Employee",
+    "Self-employed"
+   ],
+   "u": 1320,
+   "b": 5500,
+   "r": 24,
+   "dl": "",
+   "s": "ended",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/course-fees-relief",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief for course fees tied to your work. YA 2025 was the last year it could be claimed.",
+   "df": "",
+   "who": "Was for people taking courses relevant to their job or a new career.",
+   "how": "No longer claimable from YA 2026.",
+   "mx": "Was up to S$5,500 a year",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_course.txt",
+     "phrase": "Course Fees Relief has been discontinued with effect from Year of Assessment (YA) 2026",
+     "found": true
+    },
+    {
+     "source": "p_course.txt",
+     "phrase": "maximum of $5,500",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "fdwl-relief",
+   "n": "Foreign Domestic Worker Levy Relief",
+   "t": "Parents and family",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Working mother"
+   ],
+   "u": 2592,
+   "b": 10800,
+   "r": 24,
+   "dl": "",
+   "s": "ended",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/foreign-domestic-worker-levy-(fdwl)-relief",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Relief for married working women on the levy paid for a domestic helper. YA 2024 was the last year.",
+   "df": "",
+   "who": "Was for married, divorced or widowed working women employing a foreign domestic worker.",
+   "how": "No longer claimable from YA 2025.",
+   "mx": "Was twice the levy paid on one helper, e.g. S$7,200 at the S$300 monthly levy or S$10,800 at S$450",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_fdwl.txt",
+     "phrase": "The FDWL Relief has been discontinued with effect from Year of Assessment (YA) 2025",
+     "found": true
+    },
+    {
+     "source": "p_fdwl.txt",
+     "phrase": "$7,200 (2 x $3,600)",
+     "found": true
+    },
+    {
+     "source": "p_fdwl.txt",
+     "phrase": "$10,800",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "cpf-top-up-mrss",
+   "n": "CPF top-up relief on MRSS-matched top-ups",
+   "t": "CPF and retirement",
+   "k": "Relief",
+   "d": "You",
+   "f": [
+    "Supporting parents"
+   ],
+   "u": 0,
+   "b": 0,
+   "r": 0,
+   "dl": "",
+   "s": "ended",
+   "law": "Income Tax Act 1947 s39",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr39-",
+   "src": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions/tax-reliefs/central-provident-fund-(cpf)-cash-top-up-relief",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "Top-ups that earn a government MRSS matching grant stopped qualifying for tax relief from YA 2026 (top-ups from 1 Jan 2025).",
+   "df": "",
+   "who": "Was for people topping up seniors' Retirement Accounts that attract MRSS grants.",
+   "how": "Ended for top-ups received from 1 Jan 2025.",
+   "mx": "No relief on top-ups matched under the Matched Retirement Savings Scheme",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_topup.txt",
+     "phrase": "Matched Retirement Savings Scheme (MRSS) will not be eligible for CPF Cash Top-up Relief from YA 2026",
+     "found": true
+    }
+   ]
+  },
+  {
+   "id": "angel-investors-tax-deduction",
+   "n": "Angel Investors Tax Deduction Scheme",
+   "t": "Investing",
+   "k": "Deduction",
+   "d": "You",
+   "f": [
+    "Investor"
+   ],
+   "u": 60000,
+   "b": 250000,
+   "r": 24,
+   "dl": "",
+   "s": "ended",
+   "law": "Income Tax Act 1947 s37N",
+   "lu": "https://sso.agc.gov.sg/Act/ITA1947?ProvIds=pr37N-",
+   "src": "https://www.iras.gov.sg/schemes/individual-income-tax/angel-investors-tax-deduction-scheme-(aitd)",
+   "nw": false,
+   "y": 0,
+   "yc": "",
+   "yu": "",
+   "doc": "IRAS",
+   "sm": "A deduction for approved angel investors backing start-ups. It lapsed, with no new approvals after 31 Mar 2020.",
+   "df": "",
+   "who": "Was for approved angel investors.",
+   "how": "Lapsed.",
+   "mx": "Was 50% of up to S$500,000 invested, so a deduction of up to S$250,000",
+   "per": "",
+   "cap": false,
+   "vf": true,
+   "checks": [
+    {
+     "source": "p_aitd.txt",
+     "phrase": "AITD scheme has lapsed",
+     "found": true
+    },
+    {
+     "source": "p_aitd.txt",
+     "phrase": "overall deduction cap of $250,000",
+     "found": true
+    }
+   ]
+  }
+ ]
+}
